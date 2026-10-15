@@ -469,6 +469,7 @@ describe('durabilityUsed with damage component', () => {
 
 describe('componentMap getters (1.20.5+)', () => {
   const Item = require('prismarine-item')('1.20.5')
+  const registry = require('prismarine-registry')('1.20.5')
 
   describe('customName', () => {
     it('reads from componentMap when custom_name is present', () => {
@@ -612,7 +613,7 @@ describe('componentMap getters (1.20.5+)', () => {
         itemId: 830,
         itemCount: 1,
         components: [
-          { type: 'enchantments', data: enchData }
+          { type: 'enchantments', data: { enchantments: [{ id: registry.enchantmentsByName.sharpness.id, level: 5 }], showTooltip: true } }
         ]
       })
       expect(item.enchants).toStrictEqual(enchData)
@@ -658,7 +659,7 @@ describe('componentMap setters (1.20.5+)', () => {
   it('customName setter writes to componentMap when it exists', () => {
     const item = new Item(registry.itemsByName.diamond_sword.id, 1)
     item.customName = '{"text":"Cool Sword"}'
-    expect(item.componentMap.get('custom_name')).toStrictEqual({ type: 'custom_name', data: '{"text":"Cool Sword"}' })
+    expect(item.componentMap.get('custom_name')).toStrictEqual({ type: 'custom_name', data: nbt.comp({ text: nbt.string('Cool Sword') }) })
     expect(item.customName).toBe('{"text":"Cool Sword"}')
   })
 
@@ -666,7 +667,7 @@ describe('componentMap setters (1.20.5+)', () => {
     const item = new Item(registry.itemsByName.diamond_sword.id, 1)
     const lore = ['{"text":"Lore line"}']
     item.customLore = lore
-    expect(item.componentMap.get('lore')).toStrictEqual({ type: 'lore', data: lore })
+    expect(item.componentMap.get('lore')).toStrictEqual({ type: 'lore', data: [nbt.comp({ text: nbt.string('Lore line') })] })
     expect(item.customLore).toStrictEqual(lore)
   })
 
