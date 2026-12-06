@@ -327,7 +327,7 @@ function loader (registryOrVersion) {
         if (!this.nbt) this.nbt = nbt.comp({})
         this.nbt.value[useStoredEnchants ? 'StoredEnchantments' : enchListName] = nbt.list(nbt.comp(enchs))
       } else if (this.enchants.length !== 0) {
-        delete this.nbt?.[useStoredEnchants ? 'StoredEnchantments' : enchListName]
+        delete this.nbt?.value?.[useStoredEnchants ? 'StoredEnchantments' : enchListName]
       }
     }
 
