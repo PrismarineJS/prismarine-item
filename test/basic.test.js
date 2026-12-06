@@ -417,6 +417,32 @@ describe('set item.enchants', () => {
       expect(newItem).toStrictEqual(item)
     })
   })
+  describe('clearing item.enchants removes NBT tag', () => {
+    it('clears ench on 1.8.8 item', () => {
+      const Item = require('..')('1.8.8')
+      const item = new Item(279, 1, 0)
+      item.enchants = [{ name: 'fortune', lvl: 2 }]
+      expect(item.enchants).toStrictEqual([{ name: 'fortune', lvl: 2 }])
+      item.enchants = []
+      expect(item.enchants).toStrictEqual([])
+      expect(item.nbt.value.ench).toBeUndefined()
+    })
+    it('clears Enchantments and StoredEnchantments on 1.16.5 items', () => {
+      const Item = require('..')('1.16.5')
+      const registry = require('prismarine-registry')('1.16.5')
+      const sword = new Item(registry.itemsByName.diamond_sword.id, 1)
+      sword.enchants = [{ name: 'sharpness', lvl: 5 }]
+      sword.enchants = []
+      expect(sword.enchants).toStrictEqual([])
+      expect(sword.nbt.value.Enchantments).toBeUndefined()
+
+      const book = new Item(registry.itemsByName.enchanted_book.id, 1)
+      book.enchants = [{ name: 'mending', lvl: 1 }]
+      book.enchants = []
+      expect(book.enchants).toStrictEqual([])
+      expect(book.nbt.value.StoredEnchantments).toBeUndefined()
+    })
+  })
 })
 
 describe('use Item.equal', () => {
