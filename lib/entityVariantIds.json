@@ -1,0 +1,67 @@
+{
+  "axolotl/variant": {
+    "0": "lucy",
+    "1": "wild",
+    "2": "gold",
+    "3": "cyan",
+    "4": "blue"
+  },
+  "mooshroom/variant": {
+    "0": "red",
+    "1": "brown"
+  },
+  "llama/variant": {
+    "0": "creamy",
+    "1": "white",
+    "2": "brown",
+    "3": "gray"
+  },
+  "horse/variant": {
+    "0": "white",
+    "1": "creamy",
+    "2": "chestnut",
+    "3": "brown",
+    "4": "black",
+    "5": "gray",
+    "6": "dark_brown"
+  },
+  "salmon/size": {
+    "0": "small",
+    "1": "medium",
+    "2": "large"
+  },
+  "tropical_fish/pattern": {
+    "0": "kob",
+    "256": "sunstreak",
+    "512": "snooper",
+    "768": "dasher",
+    "1024": "brinely",
+    "1280": "spotty",
+    "1": "flopper",
+    "257": "stripey",
+    "513": "glitter",
+    "769": "blockfish",
+    "1025": "betty",
+    "1281": "clayfish"
+  },
+  "fox/variant": {
+    "0": "red",
+    "1": "snow"
+  },
+  "parrot/variant": {
+    "0": "red_blue",
+    "1": "blue",
+    "2": "green",
+    "3": "yellow_blue",
+    "4": "gray"
+  },
+  "rabbit/variant": {
+    "0": "brown",
+    "1": "white",
+    "2": "black",
+    "3": "white_splotched",
+    "4": "gold",
+    "5": "salt",
+    "99": "evil"
+  }
+}
