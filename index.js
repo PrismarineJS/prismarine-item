@@ -1,3 +1,4 @@
+const { isDeepStrictEqual } = require('node:util')
 const nbt = require('prismarine-nbt')
 const hashedSlotLoader = require('./lib/hashedSlot')
 
@@ -83,7 +84,7 @@ function loader (registryOrVersion) {
           item1.type === item2.type &&
           item1.metadata === item2.metadata &&
           (matchStackSize ? item1.count === item2.count : true) &&
-          (matchNbt ? JSON.stringify(item1.nbt) === JSON.stringify(item2.nbt) : true)
+          (matchNbt ? isDeepStrictEqual(item1.nbt, item2.nbt) : true)
         )
       }
     }
