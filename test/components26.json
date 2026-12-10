@@ -1,0 +1,502 @@
+[
+  {
+    "component": {
+      "type": "dispense_behavior",
+      "data": {
+        "type": "string",
+        "value": "minecraft:default"
+      }
+    },
+    "hash": -1414794277
+  },
+  {
+    "component": {
+      "type": "attack_animation",
+      "data": {
+        "type": "whack",
+        "duration": 6
+      }
+    },
+    "hash": -982207288
+  },
+  {
+    "component": {
+      "type": "attack_animation",
+      "data": {
+        "type": "stab",
+        "duration": 17
+      }
+    },
+    "hash": 1421772596
+  },
+  {
+    "component": {
+      "type": "interact_animation",
+      "data": {
+        "type": "whack",
+        "duration": 6
+      }
+    },
+    "hash": -982207288
+  },
+  {
+    "component": {
+      "type": "cooking_fuel",
+      "data": {
+        "burnTime": {
+          "constant": false,
+          "value": "minecraft:cooking/time_wood_blocks"
+        },
+        "speedMultiplier": {
+          "constant": false,
+          "value": "minecraft:cooking/speed_default"
+        }
+      }
+    },
+    "hash": 1829998799
+  },
+  {
+    "component": {
+      "type": "compostable",
+      "data": {
+        "layers": {
+          "constant": false,
+          "value": "minecraft:compostable/low"
+        }
+      }
+    },
+    "hash": 2075224535
+  },
+  {
+    "component": {
+      "type": "pot_decorations",
+      "data": {
+        "back": {
+          "itemId": 1166,
+          "itemCount": 1,
+          "addedComponentCount": 0,
+          "removedComponentCount": 0,
+          "components": [],
+          "removeComponents": []
+        },
+        "left": {
+          "itemId": 1166,
+          "itemCount": 1,
+          "addedComponentCount": 0,
+          "removedComponentCount": 0,
+          "components": [],
+          "removeComponents": []
+        },
+        "right": {
+          "itemId": 1166,
+          "itemCount": 1,
+          "addedComponentCount": 0,
+          "removedComponentCount": 0,
+          "components": [],
+          "removeComponents": []
+        },
+        "front": {
+          "itemId": 1166,
+          "itemCount": 1,
+          "addedComponentCount": 0,
+          "removedComponentCount": 0,
+          "components": [],
+          "removeComponents": []
+        }
+      }
+    },
+    "hash": 1998504602
+  },
+  {
+    "component": {
+      "type": "block_transformer",
+      "data": 3
+    },
+    "hash": 261733193
+  },
+  {
+    "component": {
+      "type": "villager_food",
+      "data": {
+        "value": 4
+      }
+    },
+    "hash": -964794316
+  },
+  {
+    "component": {
+      "type": "sign_text_back",
+      "data": {
+        "messages": [
+          {
+            "type": "string",
+            "value": ""
+          },
+          {
+            "type": "string",
+            "value": ""
+          },
+          {
+            "type": "string",
+            "value": ""
+          },
+          {
+            "type": "string",
+            "value": ""
+          }
+        ],
+        "color": 15,
+        "hasGlowingText": false
+      }
+    },
+    "hash": -1664332830
+  },
+  {
+    "component": {
+      "type": "sign_text_front",
+      "data": {
+        "messages": [
+          {
+            "type": "string",
+            "value": ""
+          },
+          {
+            "type": "string",
+            "value": ""
+          },
+          {
+            "type": "string",
+            "value": ""
+          },
+          {
+            "type": "string",
+            "value": ""
+          }
+        ],
+        "color": 15,
+        "hasGlowingText": false
+      }
+    },
+    "hash": -1664332830
+  },
+  {
+    "component": {
+      "type": "cushion/color",
+      "data": 0
+    },
+    "hash": 1286006417
+  },
+  {
+    "component": {
+      "type": "brewing_fuel",
+      "data": {
+        "uses": {
+          "constant": false,
+          "value": "minecraft:brewing/uses_default"
+        },
+        "speedMultiplier": {
+          "constant": false,
+          "value": "minecraft:brewing/speed_default"
+        }
+      }
+    },
+    "hash": -1109022699
+  },
+  {
+    "component": {
+      "type": "mob_visibility",
+      "data": {
+        "entities": {
+          "ids": [
+            120
+          ]
+        },
+        "multiplier": 0.5
+      }
+    },
+    "hash": 8201492
+  },
+  {
+    "component": {
+      "type": "mob_visibility",
+      "data": {
+        "entities": {
+          "ids": [
+            156
+          ]
+        },
+        "multiplier": 0.5
+      }
+    },
+    "hash": -407642323
+  },
+  {
+    "component": {
+      "type": "mob_visibility",
+      "data": {
+        "entities": {
+          "ids": [
+            32
+          ]
+        },
+        "multiplier": 0.5
+      }
+    },
+    "hash": 1234665895
+  },
+  {
+    "component": {
+      "type": "mob_visibility",
+      "data": {
+        "entities": {
+          "ids": [
+            104,
+            105
+          ]
+        },
+        "multiplier": 0.5
+      }
+    },
+    "hash": 805911184
+  },
+  {
+    "component": {
+      "type": "provides_pottery_pattern",
+      "data": 0
+    },
+    "hash": 920506421
+  },
+  {
+    "component": {
+      "type": "dispense_behavior",
+      "data": {
+        "type": "list",
+        "value": {
+          "type": "compound",
+          "value": [
+            {
+              "offset": {
+                "type": "list",
+                "value": {
+                  "type": "double",
+                  "value": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              },
+              "sound": {
+                "type": "compound",
+                "value": {
+                  "volume": {
+                    "type": "float",
+                    "value": 2
+                  },
+                  "sound": {
+                    "type": "string",
+                    "value": "minecraft:entity.blaze.shoot"
+                  },
+                  "pitch": {
+                    "type": "compound",
+                    "value": {
+                      "min": {
+                        "type": "float",
+                        "value": 0.800000011920929
+                      },
+                      "max": {
+                        "type": "float",
+                        "value": 1.2000000476837158
+                      },
+                      "plateau": {
+                        "type": "float",
+                        "value": 0
+                      },
+                      "type": {
+                        "type": "string",
+                        "value": "minecraft:trapezoid"
+                      }
+                    }
+                  }
+                }
+              },
+              "scale": {
+                "type": "double",
+                "value": 1
+              },
+              "power": {
+                "type": "float",
+                "value": 1
+              },
+              "uncertainty": {
+                "type": "float",
+                "value": 6.666666507720947
+              },
+              "type": {
+                "type": "string",
+                "value": "minecraft:shoot_projectile"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "hash": 1738515372
+  },
+  {
+    "component": {
+      "type": "sulfur_cube_content",
+      "data": {
+        "itemId": 1,
+        "itemCount": 3,
+        "addedComponentCount": 1,
+        "removedComponentCount": 1,
+        "components": [
+          {
+            "type": "damage",
+            "data": 4
+          }
+        ],
+        "removeComponents": [
+          {
+            "type": "lore"
+          }
+        ]
+      }
+    },
+    "hash": -708776870
+  },
+  {
+    "component": {
+      "type": "pot_decorations",
+      "data": {
+        "back": {
+          "itemId": 1,
+          "itemCount": 3,
+          "addedComponentCount": 1,
+          "removedComponentCount": 1,
+          "components": [
+            {
+              "type": "damage",
+              "data": 4
+            }
+          ],
+          "removeComponents": [
+            {
+              "type": "lore"
+            }
+          ]
+        }
+      }
+    },
+    "hash": -1568997744
+  },
+  {
+    "component": {
+      "type": "waxed"
+    },
+    "hash": -982207288
+  },
+  {
+    "component": {
+      "type": "compostable",
+      "data": {
+        "layers": {
+          "constant": true,
+          "value": 2
+        }
+      }
+    },
+    "hash": 1430757529
+  },
+  {
+    "component": {
+      "type": "cooking_fuel",
+      "data": {
+        "burnTime": {
+          "constant": true,
+          "value": 4
+        },
+        "speedMultiplier": {
+          "constant": true,
+          "value": 0.75
+        }
+      }
+    },
+    "hash": 275426851
+  },
+  {
+    "component": {
+      "type": "brewing_fuel",
+      "data": {
+        "uses": {
+          "constant": true,
+          "value": 2
+        },
+        "speedMultiplier": {
+          "constant": true,
+          "value": 1
+        }
+      }
+    },
+    "hash": 1874527309
+  },
+  {
+    "component": {
+      "type": "mob_visibility",
+      "data": {
+        "entities": {
+          "name": "minecraft:undead"
+        },
+        "multiplier": 0.125
+      }
+    },
+    "hash": -1307928528
+  },
+  {
+    "component": {
+      "type": "sign_text_front",
+      "data": {
+        "messages": [
+          {
+            "type": "string",
+            "value": "x"
+          },
+          {
+            "type": "string",
+            "value": "x"
+          },
+          {
+            "type": "string",
+            "value": "x"
+          },
+          {
+            "type": "string",
+            "value": "x"
+          }
+        ],
+        "filteredMessages": [
+          {
+            "type": "string",
+            "value": "y"
+          },
+          {
+            "type": "string",
+            "value": "y"
+          },
+          {
+            "type": "string",
+            "value": "y"
+          },
+          {
+            "type": "string",
+            "value": "y"
+          }
+        ],
+        "color": 5,
+        "hasGlowingText": true
+      }
+    },
+    "hash": 1926124580
+  }
+]

@@ -17,6 +17,7 @@ function chatComponentJson (component) {
 function loader (registryOrVersion) {
   const registry = typeof registryOrVersion === 'string' ? require('prismarine-registry')(registryOrVersion) : registryOrVersion
   const hashedSlot = registry.type === 'pc' && registry.protocol?.types?.HashedSlot ? hashedSlotLoader(registry) : null
+  const compareComponents = registry.type === 'pc' && registry.version.version >= 778
   class Item {
     constructor (type, count, metadata, nbt, stackId, sentByServer) {
       if (type == null) return
@@ -84,7 +85,9 @@ function loader (registryOrVersion) {
           item1.type === item2.type &&
           item1.metadata === item2.metadata &&
           (matchStackSize ? item1.count === item2.count : true) &&
-          (matchNbt ? isDeepStrictEqual(item1.nbt, item2.nbt) : true)
+          (!matchNbt || (isDeepStrictEqual(item1.nbt, item2.nbt) && (!compareComponents ||
+            (isDeepStrictEqual(new Set(item1.components), new Set(item2.components)) &&
+             isDeepStrictEqual(new Set(item1.removedComponents), new Set(item2.removedComponents))))))
         )
       }
     }

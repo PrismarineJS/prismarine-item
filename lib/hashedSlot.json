@@ -1,5 +1,20 @@
 {
   "types": {
+    "template": ["map", {
+      "id": "string",
+      "count": { "type": "int", "default": 1 },
+      "components": { "type": ["dict", "component_hash"], "default": {} }
+    }],
+    "swing_animation": ["map", {
+      "type": { "type": "string", "default": "whack" },
+      "duration": { "type": "int", "default": 6 }
+    }],
+    "sign_text": ["map", {
+      "messages": ["list", "text"],
+      "filtered_messages": { "type": ["list", "text"], "optional": true },
+      "color": "string",
+      "has_glowing_text": "boolean"
+    }],
     "item_stack": ["map", { "id": "string", "count": "int" }],
     "filterable_string": ["map", { "raw": "string", "filtered": { "type": "string", "optional": true } }],
     "filterable_text": ["map", { "raw": "text", "filtered": { "type": "text", "optional": true } }],
@@ -17,6 +32,28 @@
       "display": { "type": "attribute_modifier_display", "optional": true, "default": { "type": "default" } }
     }],
     "attribute_modifier_display": ["map", { "type": "string", "value": { "type": "text", "optional": true } }]
+  },
+  "components26": {
+    "attack_animation": "swing_animation",
+    "interact_animation": "swing_animation",
+    "dispense_behavior": "nbt",
+    "block_transformer": "string",
+    "provides_pottery_pattern": "string",
+    "villager_food": ["map", { "nutrition": "int" }],
+    "cushion/color": "string",
+    "waxed": ["map", {}],
+    "compostable": ["map", { "layers": "nbt" }],
+    "cooking_fuel": ["map", { "burn_time": "nbt", "speed_multiplier": "nbt" }],
+    "brewing_fuel": ["map", { "uses": "nbt", "speed_multiplier": "nbt" }],
+    "mob_visibility": ["map", { "targeting_entity_types": "nbt", "visibility": "float" }],
+    "pot_decorations": ["dict", "template"],
+    "sulfur_cube_content": "template",
+    "use_remainder": "template",
+    "charged_projectiles": ["list", "template"],
+    "bundle_contents": ["list", "template"],
+    "container": ["list", ["map", { "slot": "int", "item": "template" }]],
+    "sign_text_front": "sign_text",
+    "sign_text_back": "sign_text"
   },
   "components": {
     "custom_data": "nbt",
