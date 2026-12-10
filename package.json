@@ -19,7 +19,9 @@
     "expect": "^29.1.2",
     "mocha": "^11.0.1",
     "prismarine-item": "file:.",
-    "standard": "^17.0.0"
+    "standard": "^17.0.0",
+    "minecraft-data": "https://codeload.github.com/VolmitSoftware/node-minecraft-data/tar.gz/e8c58c85d54b281bf0d93a18a27b38bf659a9d5f",
+    "minecraft-protocol": "https://codeload.github.com/VolmitSoftware/node-minecraft-protocol/tar.gz/28a372c855c6f7d7b246bf0e38af41f3a89ca765"
   },
   "keywords": [
     "minecraft",
@@ -36,5 +38,8 @@
     "prismarine-nbt": "^2.0.0",
     "prismarine-registry": "^1.4.0",
     "protodef": "^1.19.0"
+  },
+  "overrides": {
+    "minecraft-data": "$minecraft-data"
   }
 }
