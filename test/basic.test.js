@@ -250,15 +250,17 @@ describe('item.spawnEggMobName', () => {
   })
   describe('bedrock_1.17.10 test', () => {
     it('zombie egg', () => {
-      const Item = require('prismarine-item')('bedrock_1.17.10')
-      const item = Item.fromNotch({ network_id: 936, count: 1, metadata: 0, stack_id: 0, has_stack_id: true, extra: { has_nbt: false, can_place_on: [], can_destroy: [] } })
+      const registry = require('prismarine-registry')('bedrock_1.17.10')
+      const Item = require('prismarine-item')(registry)
+      const item = Item.fromNotch({ network_id: registry.itemsByName.zombie_spawn_egg.id, count: 1, metadata: 0, stack_id: 0, has_stack_id: true, extra: { has_nbt: false, can_place_on: [], can_destroy: [] } })
       expect(item.spawnEggMobName).toStrictEqual('zombie')
     })
   })
   describe('bedrock_1.19.1 test', () => {
     it('zombie egg', () => {
-      const Item = require('prismarine-item')('bedrock_1.19.1')
-      const item = Item.fromNotch({ network_id: 979, count: 1, metadata: 0, stack_id: 0, has_stack_id: true, extra: { has_nbt: false, can_place_on: [], can_destroy: [] } })
+      const registry = require('prismarine-registry')('bedrock_1.19.1')
+      const Item = require('prismarine-item')(registry)
+      const item = Item.fromNotch({ network_id: registry.itemsByName.zombie_spawn_egg.id, count: 1, metadata: 0, stack_id: 0, has_stack_id: true, extra: { has_nbt: false, can_place_on: [], can_destroy: [] } })
       expect(item.spawnEggMobName).toStrictEqual('zombie')
     })
   })
